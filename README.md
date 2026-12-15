@@ -1,5 +1,37 @@
 # shadcn-plus
 
+compadcn is a modern CLI wrapper around shadcn-ui that adds presets, remove support, linting, and an interactive TUI for blazing-fast component workflows
+
+## Table of contents
+
+- [Features](#features)
+- [Local development](#local-development)
+- [Output and automation](#output-and-automation)
+- [Installation](#installation)
+- [Commands](#commands)
+- [`shadcn-plus doctor`](#shadcn-plus-doctor)
+- [`shadcn-plus inventory`](#shadcn-plus-inventory)
+- [`shadcn-plus graph`](#shadcn-plus-graph)
+- [`shadcn-plus audit` and `shadcn-plus why <reference>`](#shadcn-plus-audit-and-shadcn-plus-why-reference)
+- [`shadcn-plus plan`](#shadcn-plus-plan)
+- [`shadcn-plus apply`, `operation`, and `restore`](#shadcn-plus-apply-operation-and-restore)
+- [`shadcn-plus check`](#shadcn-plus-check)
+- [Reviewed check baselines](#reviewed-check-baselines)
+- [Agent skill and CI integration](#agent-skill-and-ci-integration)
+- [`shadcn-plus search [query]`](#shadcn-plus-search-query)
+- [`shadcn-plus add [components...]`](#shadcn-plus-add-components)
+- [`shadcn-plus collection`](#shadcn-plus-collection)
+- [`shadcn-plus collection migrate`](#shadcn-plus-collection-migrate)
+- [`shadcn-plus remove <references...>`](#shadcn-plus-remove-references)
+- [`shadcn-plus lint`](#shadcn-plus-lint)
+- [`shadcn-plus preset`](#shadcn-plus-preset)
+- [Requirements](#requirements)
+- [How It Works](#how-it-works)
+- [File Structure](#file-structure)
+- [Custom Presets](#custom-presets)
+
+---
+
 A CLI for inventorying, auditing, and safely managing components across shadcn
 registries, formerly named compadcn.
 
@@ -978,3 +1010,7 @@ and an exact backup. The legacy preset commands remain available and can be:
 3. Commit your changes (`git commit -m 'Add some amazing feature'`)
 4. Push to the branch (`git push origin feat/amazing-feature`)
 5. Open a Pull Request
+
+## License
+
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
